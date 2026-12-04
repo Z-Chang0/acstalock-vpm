@@ -1,0 +1,27 @@
+{
+    "name":  "Acsta Lock Official VPM Repository",
+    "id":  "com.zchang.acstalock.vpm",
+    "url":  "https://z-chang0.github.io/acstalock-vpm/index.json",
+    "author":  "Z-Chang0",
+    "packages":  {
+                     "com.zchang.acstalock":  {
+                                                  "versions":  {
+                                                                   "1.0.0":  {
+                                                                                 "name":  "com.zchang.acstalock",
+                                                                                 "version":  "1.0.0",
+                                                                                 "displayName":  "Acsta Lock",
+                                                                                 "description":  "VRChat アバター再アップロード抑止・アクリルスタンド風ロック保護ツール",
+                                                                                 "unity":  "2022.3",
+                                                                                 "vpmDependencies":  {
+                                                                                                         "com.vrchat.avatars":  ">=3.7.0"
+                                                                                                     },
+                                                                                 "author":  {
+                                                                                                "name":  "Z-Chang0"
+                                                                                            },
+                                                                                 "url":  "https://z-chang0.github.io/acstalock-vpm/releases/v1.0.0/com.zchang.acstalock-1.0.0.zip",
+                                                                                 "zipSHA256":  "12d05bc5423d45c12bf2a2a10583bf65b36a3c9a31b887c9d4c84e44d10d54f9"
+                                                                             }
+                                                               }
+                                              }
+                 }
+}
