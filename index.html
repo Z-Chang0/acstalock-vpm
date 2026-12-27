@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acsta Lock — VCC / ALCOM リポジトリ追加</title>
+  <style>
+    body { font-family: "Segoe UI", "Yu Gothic UI", Meiryo, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 40px 16px; display: flex; justify-content: center; }
+    .card { max-width: 620px; width: 100%; background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 32px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+    h1 { margin: 0 0 8px; font-size: 24px; color: #38bdf8; }
+    p { color: #cbd5e1; line-height: 1.7; font-size: 14px; }
+    .btn-primary { display: block; text-align: center; background: #10b981; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 16px 24px; border-radius: 10px; margin: 24px 0 16px; transition: background 0.15s; }
+    .btn-primary:hover { background: #059669; }
+    .url-box { display: flex; gap: 8px; margin-top: 8px; }
+    input { flex: 1; background: #0f172a; border: 1px solid #475569; color: #e2e8f0; border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+    button { background: #3b82f6; color: #fff; border: none; border-radius: 8px; padding: 10px 16px; font-weight: 600; cursor: pointer; }
+    button:hover { background: #2563eb; }
+    .steps { background: #0f172a; border-radius: 10px; padding: 16px 20px; margin-top: 24px; font-size: 13px; color: #cbd5e1; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Acsta Lock 公式 VPM リポジトリ</h1>
+    <p>下のボタンをクリックすると、VRChat Creator Companion (VCC) または ALCOM が開き、<strong>Acsta Lock</strong> 本体をプロジェクトへ追加できます。</p>
+    <a class="btn-primary" href="vcc://vpm/addRepo?url=https%3A%2F%2Fz-chang0.github.io%2Facstalock-vpm%2Findex.json">＋ VCC / ALCOM にワンクリックで追加する</a>
+    <p style="margin-bottom:4px;font-size:12px;color:#94a3b8;">手動で追加する場合のリポジトリ URL：</p>
+    <div class="url-box">
+      <input id="repoUrl" type="text" readonly value="https://z-chang0.github.io/acstalock-vpm/index.json">
+      <button onclick="navigator.clipboard.writeText(document.getElementById('repoUrl').value);this.textContent='コピー完了';">URLをコピー</button>
+    </div>
+    <div class="steps">
+      <strong>導入後の初期設定（初回のみ）</strong><br>
+      1. VCC / ALCOM の「Manage Project」から <strong>Acsta Lock</strong> をプロジェクトへ追加します。<br>
+      2. Unity 上部メニュー <code>Tools &gt; Acsta Lock &gt; 設定画面を開く</code> をクリックします。<br>
+      3. 初回起動時に開く「キー認証」画面で <strong>BOOTH の注文番号</strong> を入力し、キー発行・認証を行ってください。
+    </div>
+  </div>
+</body>
+</html>
